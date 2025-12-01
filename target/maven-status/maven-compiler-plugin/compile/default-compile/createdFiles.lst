@@ -1,0 +1,7 @@
+com/bajajfinserv/health/dto/SolutionSubmissionRequest.class
+com/bajajfinserv/health/BajajFinservHealthApplication.class
+com/bajajfinserv/health/dto/WebhookGenerationRequest.class
+com/bajajfinserv/health/dto/WebhookGenerationResponse.class
+com/bajajfinserv/health/config/RestTemplateConfiguration.class
+com/bajajfinserv/health/service/SqlQueryService.class
+com/bajajfinserv/health/service/WebhookIntegrationService.class
